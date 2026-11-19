@@ -164,12 +164,12 @@
       <elementName>In</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>RESET</string>
-        </entry>
-        <entry>
           <string>rotation</string>
           <rotation rotation="1"/>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>RESET</string>
         </entry>
       </elementAttributes>
       <pos x="-240" y="840"/>
@@ -178,12 +178,12 @@
       <elementName>In</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>LOAD</string>
-        </entry>
-        <entry>
           <string>rotation</string>
           <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>LOAD</string>
         </entry>
       </elementAttributes>
       <pos x="-280" y="20"/>
@@ -337,12 +337,12 @@
       <elementName>Rectangle</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>BUS</string>
-        </entry>
-        <entry>
           <string>RectHeight</string>
           <int>50</int>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>BUS</string>
         </entry>
         <entry>
           <string>RectWidth</string>
@@ -369,7 +369,7 @@
           <string>4-BIT D-Type Register</string>
         </entry>
       </elementAttributes>
-      <pos x="-540" y="720"/>
+      <pos x="0" y="660"/>
     </visualElement>
     <visualElement>
       <elementName>Text</elementName>

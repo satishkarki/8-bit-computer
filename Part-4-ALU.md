@@ -45,13 +45,16 @@ XOR each bit of B with a "subtract" signal (flips the bits) and wire that same s
 ## 2. ALU Design
 Here is an 8-bit adder/subtractor circuit I built using the adder and D flipflop in `Digital`. If you pay attention to the screenshot, input from A (11) and B(10) result in the output (101). 
 
-![8-bit-adder](Image-assets/part-4-ALU/8-bit-adder.png)
+![8-bit-adder](Image-assets/Part-4-ALU/8-bit-adder.png)
 
 ## 3. Building the ALU
 
 Below is the euivalent circuit using the 74LSXX family of chips. Register A is loading 8 (1000) to ALU and Register B is loading 10(1010) to ALU. The output 18 (10010) is laoded in bus.
 
-![8-bit-ALU](Image-assets/part-4-ALU/8-bit-ALU.gif)
+![8-bit-ALU](Image-assets/Part-4-ALU/8-bit-ALU.gif)
 
+And just to zoom into the ALU part of the circuit, here is how it looks
+
+![ALU Part](Image-assets/Part-4-ALU/ALU-Part-Only.png)
 
 

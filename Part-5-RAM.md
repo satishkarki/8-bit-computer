@@ -22,7 +22,13 @@ With all the above context, let's look at the block diaram of [74F189 IC](https:
 
 ## 2. RAM Build
 
-[74F189 IC](https://eater.net/datasheets/74189.pdf) is a  64-bit (16-WORD * 4-BIT) memory cell array. For our RAM we will need two of these. 
+[74F189 IC](https://eater.net/datasheets/74189.pdf) is a  64-bit (16-WORD * 4-BIT) memory cell array. For our RAM we will need two of these. Along with 74F189, we are using two 7404 Hex inverting gates and one 74245 Octal bus transceiver to connect to our data bus.
+
+Here is how the circuit looks like:
+![16-Words-x-8-Bits-RAM](Image-assets/Part-5-RAM/16-Words-x-8-Bits-RAM.png)
+
+RAM memory address 0xO (A4 A3 A2 A1 : 0000) is storing 0x81 (D8 D7 D6 D5 D4 D3 D2 D1 : 10000001) as shown in the screenshot.
+
 
 
 
